@@ -42,10 +42,10 @@ jobs:
           printf '{"updated":"%s","stats":%s,"streak":%s}\n' "$(date +%Y-%m-%d)" "$STATS" "$STREAK" > stats.json
           echo "Stats updated for $(date +%Y-%m-%d)"
 
-      - name: Commit and push
-        run: |
-          git config user.name "jinef-john"
-          git config user.email "80605992+jinef-john@users.noreply.github.com"
-          git add Images/opbento.png stats.json
-          git diff --staged --quiet || git commit -m "chore: daily update $(date +%Y-%m-%d)"
-          git push
+      # - name: Commit and push
+      #   run: |
+      #     git config user.name "jinef-john"
+      #     git config user.email "80605992+jinef-john@users.noreply.github.com"
+      #     git add Images/opbento.png stats.json
+      #     git diff --staged --quiet || git commit -m "chore: daily update $(date +%Y-%m-%d)"
+      #     git push
